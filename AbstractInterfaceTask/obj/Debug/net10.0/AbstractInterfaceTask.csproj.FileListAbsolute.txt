@@ -1,0 +1,14 @@
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/bin/Debug/net10.0/AbstractInterfaceTask
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/bin/Debug/net10.0/AbstractInterfaceTask.deps.json
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/bin/Debug/net10.0/AbstractInterfaceTask.runtimeconfig.json
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/bin/Debug/net10.0/AbstractInterfaceTask.dll
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/bin/Debug/net10.0/AbstractInterfaceTask.pdb
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.AssemblyInfoInputs.cache
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.AssemblyInfo.cs
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.csproj.CoreCompileInputs.cache
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.dll
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/refint/AbstractInterfaceTask.dll
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.pdb
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/AbstractInterfaceTask.genruntimeconfig.cache
+/Users/a1234/RiderProjects/AbstractInterfaceTask/AbstractInterfaceTask/obj/Debug/net10.0/ref/AbstractInterfaceTask.dll
